@@ -1,0 +1,215 @@
+/* Body & general */
+body {
+    font-family: Arial, sans-serif;
+    background: #e6f7ff;
+    margin: 0;
+    padding: 0;
+    color: #000;
+}
+
+/* Chat container */
+.chat-container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #f0faff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+    padding: 15px 20px;
+    background: #00cfff;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Header buttons */
+.chat-header .header-buttons a {
+    background: #0099cc;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    margin-left: 5px;
+    font-size: 0.9em;
+    transition: background 0.2s;
+}
+.chat-header .header-buttons a:hover {
+    background: #0077aa;
+}
+
+/* Messages area */
+.chat-messages {
+    height: 400px;
+    overflow-y: auto;
+    padding: 15px;
+    background: #f0faff;
+}
+
+/* Each message */
+.message {
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    background: #d4f0ff;
+    position: relative;
+    font-size: 0.95em;
+}
+
+/* Role tags */
+.role {
+    background: #0077aa;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 15px;
+    margin-left: 6px;
+    font-size: 0.8em;
+    vertical-align: middle;
+}
+
+/* Delete button */
+.deleteMsg {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+/* Chat input */
+.chat-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    background: #f0faff;
+}
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95em;
+}
+.chat-input button {
+    margin-left: 8px;
+    padding: 10px 20px;
+    border: none;
+    background: #00cfff;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.chat-input button:hover {
+    background: #0099cc;
+}
+
+/* Login page */
+.login-container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 25px 20px;
+    background: #f0faff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    text-align: center;
+}
+.login-container input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.login-container button {
+    padding: 10px 25px;
+    background: #00cfff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.login-container button:hover {
+    background: #0099cc;
+}
+.error {
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+/* Private message notification */
+.pm-notification {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #00cfff;
+    color: #fff;
+    padding: 14px 24px;
+    border-radius: 30px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    font-weight: bold;
+    animation: popUp 0.5s ease-out, fadeOut 0.5s ease-out 4.5s forwards;
+    z-index: 9999;
+}
+
+/* Notification animations */
+@keyframes popUp {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeOut {
+    0% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Private chat input tweaks */
+#searchUser {
+    font-size: 0.95em;
+}
+
+#startPrivateBtn {
+    transition: background 0.2s;
+}
+#startPrivateBtn:hover {
+    background: #0099cc;
+}
+
+/* Private messages area */
+#privateMessages {
+    background: #f0faff;
+    border-top:1px solid #ccc;
+    border-bottom:1px solid #ccc;
+    padding:10px;
+    border-radius:0 0 12px 12px;
+}
+
+.chat-footer {
+    background-color: #1a1f2b; /* Dark Arctic color */
+    color: #a0d8f1;            /* Light blue text */
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+    border-top: 1px solid #00cfff;
+    position: relative; /* Use relative or fixed depending on your design */
+    width: 100%;
+}
+
+.chat-footer p {
+    margin: 0;
+}
